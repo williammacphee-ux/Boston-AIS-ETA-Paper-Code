@@ -19,10 +19,6 @@ This is the focused code set for reviewing the paper's data construction, model 
 - `scripts/24_make_study_area_map.R` creates the two-panel study-area map.
 - `scripts/26_make_lead_time_accuracy.R` creates the lead-time accuracy figure from `data/q4_2025_lead_band_accuracy.csv`.
 
-## Supporting direction-label review
-
-The `supplementary/` folder contains `10_build_manual_review_tracks.py` and `18_summarize_direction_flags.py`. These support the audit trail for uncertain or flagged arrival labels; they are not model-fitting scripts.
-
 ## Data and environment
 
 The archive contains the selected code and the small Q4 lead-band metrics table, not the full AIS archives. Rebuilding the data tables requires the AIS CSV/ZIP extracts and the processed tables referenced by the scripts. The project uses Python with NumPy, scikit-learn, and joblib for model scripts; the figure scripts also require R. The NOAA boundary and Natural Earth land geometry are project reference data rather than Python code.
